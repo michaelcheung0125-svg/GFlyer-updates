@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "revision": 27,
- "updatedAt": "2026-11-27",
+ "revision": 28,
+ "updatedAt": "2026-11-30",
  "source": "皮克敏純點明信片地圖 pikmin.talllkai.com",
  "categories": [
   {
@@ -3204,21 +3204,6 @@
    "icon": "🏨",
    "enabled": true,
    "updatedAt": "2026-11-26"
-  },
-  {
-   "id": "pure-180945",
-   "categoryId": "pure",
-   "subcategoryId": "公園",
-   "name": "環東大道",
-   "lat": 25.058407,
-   "lng": 121.583516,
-   "note": "臺北市·內湖區",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "🌳",
-   "enabled": true,
-   "updatedAt": "2026-05-28"
   },
   {
    "id": "pure-180946",
@@ -10046,21 +10031,6 @@
    "updatedAt": "2026-06-02"
   },
   {
-   "id": "pure-181998",
-   "categoryId": "pure",
-   "subcategoryId": "水邊",
-   "name": "龍德路72號",
-   "lat": 22.654173,
-   "lng": 120.301894,
-   "note": "高雄市·鼓山區",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "🌊",
-   "enabled": true,
-   "updatedAt": "2026-05-28"
-  },
-  {
    "id": "pure-182003",
    "categoryId": "pure",
    "subcategoryId": "超市",
@@ -12401,21 +12371,6 @@
    "updatedAt": "2026-05-23"
   },
   {
-   "id": "pure-182559",
-   "categoryId": "pure",
-   "subcategoryId": "森林",
-   "name": "濱海路三段152號",
-   "lat": 25.19167,
-   "lng": 121.423255,
-   "note": "新北市·沙崙里",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "🌲",
-   "enabled": true,
-   "updatedAt": "2026-05-23"
-  },
-  {
    "id": "pure-182560",
    "categoryId": "pure",
    "subcategoryId": "森林",
@@ -12536,21 +12491,6 @@
    "updatedAt": "2026-05-23"
   },
   {
-   "id": "pure-182572",
-   "categoryId": "pure",
-   "subcategoryId": "公園",
-   "name": "中研院步道",
-   "lat": 25.044079,
-   "lng": 121.613938,
-   "note": "臺北市·中研里",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "🌳",
-   "enabled": true,
-   "updatedAt": "2026-05-23"
-  },
-  {
    "id": "pure-182573",
    "categoryId": "pure",
    "subcategoryId": "公園",
@@ -12573,21 +12513,6 @@
    "lat": 25.027018,
    "lng": 121.497718,
    "note": "臺北市·日善里",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "🌳",
-   "enabled": true,
-   "updatedAt": "2026-05-23"
-  },
-  {
-   "id": "pure-182575",
-   "categoryId": "pure",
-   "subcategoryId": "公園",
-   "name": "福德南路152-88",
-   "lat": 25.058505,
-   "lng": 121.500537,
-   "note": "新北市·光輝里",
    "period": "",
    "remindDays": null,
    "thumbnail": null,
@@ -12708,21 +12633,6 @@
    "lat": 25.019661,
    "lng": 121.477539,
    "note": "新北市·雙玉里",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "🌳",
-   "enabled": true,
-   "updatedAt": "2026-05-23"
-  },
-  {
-   "id": "pure-182584",
-   "categoryId": "pure",
-   "subcategoryId": "公園",
-   "name": "忠孝東路五段236巷",
-   "lat": 25.038704,
-   "lng": 121.57228,
-   "note": "臺北市·安康里",
    "period": "",
    "remindDays": null,
    "thumbnail": null,
@@ -13703,7 +13613,7 @@
    "thumbnail": null,
    "icon": "🧺",
    "enabled": true,
-   "updatedAt": "2026-11-27"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-182692",
@@ -15671,21 +15581,6 @@
    "updatedAt": "2026-06-26"
   },
   {
-   "id": "pure-182960",
-   "categoryId": "pure",
-   "subcategoryId": "機場",
-   "name": "撫遠街413-421",
-   "lat": 25.067031,
-   "lng": 121.564919,
-   "note": "臺北市·莊敬里",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "✈️",
-   "enabled": true,
-   "updatedAt": "2026-05-23"
-  },
-  {
    "id": "pure-182962",
    "categoryId": "pure",
    "subcategoryId": "公車站",
@@ -16074,21 +15969,6 @@
    "icon": "🍣",
    "enabled": true,
    "updatedAt": "2026-11-25"
-  },
-  {
-   "id": "pure-183003",
-   "categoryId": "pure",
-   "subcategoryId": "路邊",
-   "name": "大理街157-159",
-   "lat": 25.034035,
-   "lng": 121.496148,
-   "note": "臺北市·糖廍里",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "🛣️",
-   "enabled": true,
-   "updatedAt": "2026-05-23"
   },
   {
    "id": "pure-183004",
@@ -17696,21 +17576,6 @@
    "updatedAt": "2026-06-02"
   },
   {
-   "id": "pure-183196",
-   "categoryId": "pure",
-   "subcategoryId": "郵局",
-   "name": "西華街18-22號",
-   "lat": 22.998788,
-   "lng": 120.210401,
-   "note": "臺南市·公園里",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "📮",
-   "enabled": true,
-   "updatedAt": "2026-06-01"
-  },
-  {
    "id": "pure-183197",
    "categoryId": "pure",
    "subcategoryId": "郵局",
@@ -17743,7 +17608,7 @@
   {
    "id": "pure-183200",
    "categoryId": "pure",
-   "subcategoryId": "郵局",
+   "subcategoryId": "路邊",
    "name": "中華東路二段243巷",
    "lat": 22.982551,
    "lng": 120.233761,
@@ -17751,9 +17616,9 @@
    "period": "",
    "remindDays": null,
    "thumbnail": null,
-   "icon": "📮",
+   "icon": "🛣️",
    "enabled": true,
-   "updatedAt": "2026-06-02"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-183202",
@@ -18623,7 +18488,7 @@
    "thumbnail": null,
    "icon": "🛣️",
    "enabled": true,
-   "updatedAt": "2026-11-27"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-183295",
@@ -20378,7 +20243,7 @@
    "thumbnail": null,
    "icon": "🛒",
    "enabled": true,
-   "updatedAt": "2026-06-10"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-184032",
@@ -21058,7 +20923,7 @@
   {
    "id": "pure-184309",
    "categoryId": "pure",
-   "subcategoryId": "服裝店",
+   "subcategoryId": "路邊",
    "name": "鎮南街168-184",
    "lat": 22.597725,
    "lng": 120.331857,
@@ -21066,9 +20931,9 @@
    "period": "",
    "remindDays": null,
    "thumbnail": null,
-   "icon": "👕",
+   "icon": "🛣️",
    "enabled": true,
-   "updatedAt": "2026-06-10"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-184310",
@@ -22123,7 +21988,7 @@
   {
    "id": "pure-184600",
    "categoryId": "pure",
-   "subcategoryId": "藥局",
+   "subcategoryId": "路邊",
    "name": "灣中街2-12號",
    "lat": 22.652114,
    "lng": 120.323207,
@@ -22131,9 +21996,9 @@
    "period": "",
    "remindDays": null,
    "thumbnail": null,
-   "icon": "💊",
+   "icon": "🛣️",
    "enabled": true,
-   "updatedAt": "2026-06-10"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-184601",
@@ -24536,21 +24401,6 @@
    "updatedAt": "2026-05-28"
   },
   {
-   "id": "pure-184907",
-   "categoryId": "pure",
-   "subcategoryId": "公園",
-   "name": "大墩十街",
-   "lat": 24.147749,
-   "lng": 120.644381,
-   "note": "臺中市·南屯區",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "🌳",
-   "enabled": true,
-   "updatedAt": "2026-05-29"
-  },
-  {
    "id": "pure-184908",
    "categoryId": "pure",
    "subcategoryId": "公園",
@@ -25583,7 +25433,7 @@
    "thumbnail": null,
    "icon": "📮",
    "enabled": true,
-   "updatedAt": "2026-05-27"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-184990",
@@ -26158,7 +26008,7 @@
   {
    "id": "pure-185038",
    "categoryId": "pure",
-   "subcategoryId": "郵局",
+   "subcategoryId": "路邊",
    "name": "四維路85巷",
    "lat": 24.26173,
    "lng": 120.535788,
@@ -26166,9 +26016,9 @@
    "period": "",
    "remindDays": null,
    "thumbnail": null,
-   "icon": "📮",
+   "icon": "🛣️",
    "enabled": true,
-   "updatedAt": "2026-06-01"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-185042",
@@ -26488,7 +26338,7 @@
   {
    "id": "pure-185085",
    "categoryId": "pure",
-   "subcategoryId": "車站",
+   "subcategoryId": "路邊",
    "name": "水源路",
    "lat": 24.254793,
    "lng": 120.725719,
@@ -26496,9 +26346,9 @@
    "period": "",
    "remindDays": null,
    "thumbnail": null,
-   "icon": "🚉",
+   "icon": "🛣️",
    "enabled": true,
-   "updatedAt": "2026-06-01"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-185086",
@@ -30877,21 +30727,6 @@
    "remindDays": null,
    "thumbnail": null,
    "icon": "🌉",
-   "enabled": true,
-   "updatedAt": "2026-06-10"
-  },
-  {
-   "id": "pure-186135",
-   "categoryId": "pure",
-   "subcategoryId": "體育館",
-   "name": "干城里民活動中心",
-   "lat": 25.13279,
-   "lng": 121.73003,
-   "note": "基隆市·中山區",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "🏋️",
    "enabled": true,
    "updatedAt": "2026-06-10"
   },
@@ -38793,21 +38628,6 @@
    "lat": 23.042961,
    "lng": 120.148137,
    "note": "臺南市·媽祖宮里",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "✏️",
-   "enabled": true,
-   "updatedAt": "2026-06-12"
-  },
-  {
-   "id": "pure-192578",
-   "categoryId": "pure",
-   "subcategoryId": "文具店",
-   "name": "小北百貨",
-   "lat": 25.09156,
-   "lng": 121.44633,
-   "note": "新北市·五股區",
    "period": "",
    "remindDays": null,
    "thumbnail": null,
@@ -47908,7 +47728,7 @@
   {
    "id": "pure-193866",
    "categoryId": "pure",
-   "subcategoryId": "餐廳",
+   "subcategoryId": "森林",
    "name": "萬波宏匯店",
    "lat": 25.056737,
    "lng": 121.45076,
@@ -47916,9 +47736,9 @@
    "period": "",
    "remindDays": null,
    "thumbnail": null,
-   "icon": "🍴",
+   "icon": "🌲",
    "enabled": true,
-   "updatedAt": "2026-06-24"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-193867",
@@ -49718,7 +49538,7 @@
    "thumbnail": null,
    "icon": "💅",
    "enabled": true,
-   "updatedAt": "2026-06-26"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-194003",
@@ -51442,21 +51262,6 @@
    "remindDays": null,
    "thumbnail": null,
    "icon": "🏪",
-   "enabled": true,
-   "updatedAt": "2026-06-29"
-  },
-  {
-   "id": "pure-195133",
-   "categoryId": "pure",
-   "subcategoryId": "公園",
-   "name": "文心森林公園",
-   "lat": 24.14559,
-   "lng": 120.644724,
-   "note": "臺中市·南屯區",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "🌳",
    "enabled": true,
    "updatedAt": "2026-06-29"
   },
@@ -72746,21 +72551,6 @@
    "updatedAt": "2026-07-08"
   },
   {
-   "id": "pure-205641",
-   "categoryId": "pure",
-   "subcategoryId": "飯店",
-   "name": "MWD",
-   "lat": 22.60967,
-   "lng": 120.30443,
-   "note": "高雄市·前鎮區",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "🏨",
-   "enabled": true,
-   "updatedAt": "2026-07-08"
-  },
-  {
    "id": "pure-205650",
    "categoryId": "pure",
    "subcategoryId": "咖啡杯",
@@ -72873,21 +72663,6 @@
    "lat": 22.742535,
    "lng": 120.339514,
    "note": "高雄市·楠梓區",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "☕",
-   "enabled": true,
-   "updatedAt": "2026-07-08"
-  },
-  {
-   "id": "pure-205685",
-   "categoryId": "pure",
-   "subcategoryId": "咖啡杯",
-   "name": "九如四路753巷",
-   "lat": 22.651161,
-   "lng": 120.278137,
-   "note": "高雄市·鼓山區",
    "period": "",
    "remindDays": null,
    "thumbnail": null,
@@ -73583,7 +73358,7 @@
    "thumbnail": null,
    "icon": "🖼️",
    "enabled": true,
-   "updatedAt": "2026-11-27"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-206228",
@@ -81776,21 +81551,6 @@
    "updatedAt": "2026-07-21"
   },
   {
-   "id": "pure-212730",
-   "categoryId": "pure",
-   "subcategoryId": "公園",
-   "name": "公23號公園",
-   "lat": 25.197555,
-   "lng": 121.429068,
-   "note": "新北市·淡水區",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "🌳",
-   "enabled": true,
-   "updatedAt": "2026-07-21"
-  },
-  {
    "id": "pure-212731",
    "categoryId": "pure",
    "subcategoryId": "餐廳",
@@ -86741,21 +86501,6 @@
    "updatedAt": "2026-07-30"
   },
   {
-   "id": "pure-256154",
-   "categoryId": "pure",
-   "subcategoryId": "電器行",
-   "name": "互助街",
-   "lat": 25.02752,
-   "lng": 121.462482,
-   "note": "新北市·板橋區",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "🔌",
-   "enabled": true,
-   "updatedAt": "2026-07-30"
-  },
-  {
    "id": "pure-256156",
    "categoryId": "pure",
    "subcategoryId": "電器行",
@@ -91061,21 +90806,6 @@
    "updatedAt": "2026-08-31"
   },
   {
-   "id": "pure-257463",
-   "categoryId": "pure",
-   "subcategoryId": "公園",
-   "name": "濰視眼科附近",
-   "lat": 24.810758,
-   "lng": 121.039074,
-   "note": "新竹縣·竹北市",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "🌳",
-   "enabled": true,
-   "updatedAt": "2026-08-31"
-  },
-  {
    "id": "pure-257464",
    "categoryId": "pure",
    "subcategoryId": "路邊",
@@ -91553,7 +91283,7 @@
    "thumbnail": null,
    "icon": "🦒",
    "enabled": true,
-   "updatedAt": "2026-11-27"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-257498",
@@ -94673,7 +94403,7 @@
    "thumbnail": null,
    "icon": "💊",
    "enabled": true,
-   "updatedAt": "2026-10-13"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-257726",
@@ -97643,7 +97373,7 @@
    "thumbnail": null,
    "icon": "🍰",
    "enabled": true,
-   "updatedAt": "2026-11-11"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-257944",
@@ -98588,7 +98318,7 @@
    "thumbnail": null,
    "icon": "🍰",
    "enabled": true,
-   "updatedAt": "2026-11-25"
+   "updatedAt": "2026-11-30"
   },
   {
    "id": "pure-258007",
@@ -98694,6 +98424,532 @@
    "icon": "🖼️",
    "enabled": true,
    "updatedAt": "2026-11-25"
+  },
+  {
+   "id": "pure-258014",
+   "categoryId": "pure",
+   "subcategoryId": "咖哩",
+   "name": "水上鄉春町咖喱",
+   "lat": 23.429845,
+   "lng": 120.409975,
+   "note": "嘉義縣·柳新村",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🍛",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258015",
+   "categoryId": "pure",
+   "subcategoryId": "公園",
+   "name": "新興一街和大湖一路交叉口",
+   "lat": 25.05269,
+   "lng": 121.356875,
+   "note": "桃園市·大崗里",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🌳",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258016",
+   "categoryId": "pure",
+   "subcategoryId": "公園",
+   "name": "新興一街",
+   "lat": 25.05269,
+   "lng": 121.356875,
+   "note": "桃園市·大崗里",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🌳",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258017",
+   "categoryId": "pure",
+   "subcategoryId": "公園",
+   "name": "迎曦世界花園社區",
+   "lat": 24.810323,
+   "lng": 120.971714,
+   "note": "新竹市·東區",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🌳",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258018",
+   "categoryId": "pure",
+   "subcategoryId": "森林",
+   "name": "宏城工業社旁",
+   "lat": 24.859423,
+   "lng": 120.992191,
+   "note": "新竹縣·竹北市",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🌲",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258019",
+   "categoryId": "pure",
+   "subcategoryId": "森林",
+   "name": "金鑾宮",
+   "lat": 24.837898,
+   "lng": 120.981714,
+   "note": "新竹縣·竹北市",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🌲",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258020",
+   "categoryId": "pure",
+   "subcategoryId": "便利店",
+   "name": "萊爾富龍潭武中店",
+   "lat": 24.875685,
+   "lng": 121.232571,
+   "note": "桃園市·中興里",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🏪",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258021",
+   "categoryId": "pure",
+   "subcategoryId": "水邊",
+   "name": "擬餌純點",
+   "lat": 24.963945,
+   "lng": 121.520392,
+   "note": "新北市·新店區",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🌊",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258022",
+   "categoryId": "pure",
+   "subcategoryId": "義式餐廳",
+   "name": "六合市場",
+   "lat": 24.998269,
+   "lng": 121.524193,
+   "note": "新北市·永和區",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🍝",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258023",
+   "categoryId": "pure",
+   "subcategoryId": "森林",
+   "name": "忠義山親山步道",
+   "lat": 25.140569,
+   "lng": 121.479227,
+   "note": "臺北市·北投區",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🌲",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258024",
+   "categoryId": "pure",
+   "subcategoryId": "服裝店",
+   "name": "彰濱崙尾",
+   "lat": 24.130305,
+   "lng": 120.432472,
+   "note": "彰化縣·塭仔村",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "👕",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258025",
+   "categoryId": "pure",
+   "subcategoryId": "郵局",
+   "name": "茂林情人谷",
+   "lat": 22.88651,
+   "lng": 120.665405,
+   "note": "高雄市·茂林區",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "📮",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258026",
+   "categoryId": "pure",
+   "subcategoryId": "超市",
+   "name": "美廉社大林店",
+   "lat": 23.601969,
+   "lng": 120.458606,
+   "note": "嘉義縣·平林里",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🛒",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258027",
+   "categoryId": "pure",
+   "subcategoryId": "水邊",
+   "name": "三星大德路",
+   "lat": 24.687008,
+   "lng": 121.690342,
+   "note": "宜蘭縣·尚武村",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🌊",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258028",
+   "categoryId": "pure",
+   "subcategoryId": "服裝店",
+   "name": "凱旋路三段",
+   "lat": 22.950318,
+   "lng": 120.271733,
+   "note": "臺南市·六甲里",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "👕",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258029",
+   "categoryId": "pure",
+   "subcategoryId": "義式餐廳",
+   "name": "六合市場",
+   "lat": 24.998269,
+   "lng": 121.524193,
+   "note": "新北市·永和區",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🍝",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258030",
+   "categoryId": "pure",
+   "subcategoryId": "美容院",
+   "name": "岔路口",
+   "lat": 24.003246,
+   "lng": 121.600596,
+   "note": "花蓮縣·國強里",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "💅",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258031",
+   "categoryId": "pure",
+   "subcategoryId": "公園",
+   "name": "源泉交通小公園",
+   "lat": 24.136475,
+   "lng": 120.69359,
+   "note": "臺中市·東區",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🌳",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258032",
+   "categoryId": "pure",
+   "subcategoryId": "公車站",
+   "name": "新埔鎮農會產業交流中心",
+   "lat": 24.830947,
+   "lng": 121.087956,
+   "note": "新竹縣·新埔鎮",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🚌",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258033",
+   "categoryId": "pure",
+   "subcategoryId": "公車站",
+   "name": "南投縣南投市戶政事務所",
+   "lat": 23.91052,
+   "lng": 120.689831,
+   "note": "南投縣·平和里",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🚌",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258034",
+   "categoryId": "pure",
+   "subcategoryId": "路邊",
+   "name": "平和肉品店旁邊的夾娃娃機店",
+   "lat": 23.911237,
+   "lng": 120.689923,
+   "note": "南投縣·平和里",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🛣️",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pure-258035",
+   "categoryId": "pure",
+   "subcategoryId": "橋樑",
+   "name": "竹48 中正大橋",
+   "lat": 24.785061,
+   "lng": 121.055928,
+   "note": "新竹縣·竹北市",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🌉",
+   "enabled": true,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "id": "pc-1786",
+   "categoryId": "postcard",
+   "subcategoryId": "花",
+   "name": "美國海軍藍天使（Blue Angels）特技飛行中隊",
+   "lat": 30.3481,
+   "lng": -87.287209,
+   "note": "美國",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/e3e2897f88124c65b6909901d80c751e.jpg",
+   "enabled": true,
+   "updatedAt": "2026-11-29"
+  },
+  {
+   "id": "pc-1785",
+   "categoryId": "postcard",
+   "subcategoryId": "花",
+   "name": "AT-6 德州佬式教練機",
+   "lat": 33.540222,
+   "lng": -112.36005,
+   "note": "美國",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/9cda32a0279a4ef490739d9e8eafd094.jpg",
+   "enabled": true,
+   "updatedAt": "2026-11-29"
+  },
+  {
+   "id": "pc-1784",
+   "categoryId": "postcard",
+   "subcategoryId": "花",
+   "name": "F-16C/D Fighting Falcon",
+   "lat": 33.531619,
+   "lng": -112.362248,
+   "note": "美國",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/0624f9131b5b46fc860eddbb95768f08.jpg",
+   "enabled": true,
+   "updatedAt": "2026-11-29"
+  },
+  {
+   "id": "pc-1783",
+   "categoryId": "postcard",
+   "subcategoryId": "花",
+   "name": "美國空軍第56戰鬥機聯隊",
+   "lat": 33.539231,
+   "lng": -112.36509,
+   "note": "美國",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/93d84cf34f984771b5c69809297d254c.jpg",
+   "enabled": true,
+   "updatedAt": "2026-11-29"
+  },
+  {
+   "id": "pc-1782",
+   "categoryId": "postcard",
+   "subcategoryId": "花",
+   "name": "宇賀神社",
+   "lat": 34.9764,
+   "lng": 135.7633,
+   "note": "日本",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/a543e4b627374a2aa97acfa18f098051.jpg",
+   "enabled": true,
+   "updatedAt": "2026-11-28"
+  },
+  {
+   "id": "pc-1781",
+   "categoryId": "postcard",
+   "subcategoryId": "花",
+   "name": "頂山賞鳥亭",
+   "lat": 23.176377,
+   "lng": 120.11278,
+   "note": "台灣",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/0ffe49f8e15d4340887a6b675b5cb3ec.jpg",
+   "enabled": true,
+   "updatedAt": "2026-11-28"
+  },
+  {
+   "id": "pc-1780",
+   "categoryId": "postcard",
+   "subcategoryId": "花",
+   "name": "路克空軍基地戰機尾翼紀念碑",
+   "lat": 33.540811,
+   "lng": -112.36051,
+   "note": "美國",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/b89348677ec44b5693b370a42a0796a6.jpg",
+   "enabled": true,
+   "updatedAt": "2026-11-28"
+  },
+  {
+   "id": "pc-1779",
+   "categoryId": "postcard",
+   "subcategoryId": "花",
+   "name": "瑠公圳旁大麥町",
+   "lat": 24.975984,
+   "lng": 121.541388,
+   "note": "台灣；狗雕像",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/a14de2ba5f8f45b49318bf74bda7811a.jpg",
+   "enabled": true,
+   "updatedAt": "2026-11-28"
+  },
+  {
+   "id": "pc-1778",
+   "categoryId": "postcard",
+   "subcategoryId": "花",
+   "name": "浣熊壁畫",
+   "lat": 24.974148,
+   "lng": 121.536223,
+   "note": "台灣",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/4a52d033ef244a16a9fa1501335db4bc.jpg",
+   "enabled": true,
+   "updatedAt": "2026-11-28"
+  },
+  {
+   "id": "pc-1777",
+   "categoryId": "postcard",
+   "subcategoryId": "花",
+   "name": "袋鼠貓",
+   "lat": 24.973491,
+   "lng": 121.540679,
+   "note": "台灣",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/07e816de96244066b1a2175cca43cec7.jpg",
+   "enabled": true,
+   "updatedAt": "2026-11-28"
+  },
+  {
+   "id": "pc-1776",
+   "categoryId": "postcard",
+   "subcategoryId": "花",
+   "name": "氣球飛高高",
+   "lat": 24.974096,
+   "lng": 121.541701,
+   "note": "台灣；壁畫",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/d6ecce10016f4c2997d228c294c94648.jpg",
+   "enabled": true,
+   "updatedAt": "2026-11-28"
+  },
+  {
+   "id": "pc-1773",
+   "categoryId": "postcard",
+   "subcategoryId": "花",
+   "name": "熊與鴉",
+   "lat": 25.00101,
+   "lng": 121.50767,
+   "note": "台灣；特別可愛的插畫風社區彩繪壁畫 其實是熊與黑白貓",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/33e743ae4dea44a08de7bc8d9ae7099e.jpg",
+   "enabled": true,
+   "updatedAt": "2026-11-28"
+  },
+  {
+   "id": "pc-1772",
+   "categoryId": "postcard",
+   "subcategoryId": "花",
+   "name": "牙齒寶寶",
+   "lat": 25.000475,
+   "lng": 121.509025,
+   "note": "台灣；年代感可愛牙醫鐵捲門插畫",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/61fa1cc56c674276a3996c110720d619.jpg",
+   "enabled": true,
+   "updatedAt": "2026-11-28"
+  },
+  {
+   "id": "pc-1771",
+   "categoryId": "postcard",
+   "subcategoryId": "菇",
+   "name": "「雷鳥」（Thunder Birds）F-16 戰機",
+   "lat": 36.241967,
+   "lng": -115.036777,
+   "note": "美國",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/65b0c8108fa64d0faff4b523a3127a6d.jpg",
+   "enabled": true,
+   "updatedAt": "2026-11-27"
   },
   {
    "id": "pc-1770",
