@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "revision": 40,
- "updatedAt": "2026-12-16",
+ "revision": 41,
+ "updatedAt": "2026-12-17",
  "source": "皮克敏純點明信片地圖 pikmin.talllkai.com",
  "categories": [
   {
@@ -98066,6 +98066,21 @@
    "remindDays": null,
    "thumbnail": null,
    "icon": "💅",
+   "enabled": true,
+   "updatedAt": "2026-12-16"
+  },
+  {
+   "id": "pure-258640",
+   "categoryId": "pure",
+   "subcategoryId": "墨西哥餐廳",
+   "name": "塔可餅",
+   "lat": 22.710204,
+   "lng": 120.29507,
+   "note": "高雄市·楠梓區",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🌮",
    "enabled": true,
    "updatedAt": "2026-12-16"
   },
