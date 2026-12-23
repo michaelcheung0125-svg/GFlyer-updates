@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "revision": 45,
- "updatedAt": "2026-12-22",
+ "revision": 46,
+ "updatedAt": "2026-12-23",
  "source": "皮克敏純點明信片地圖 pikmin.talllkai.com",
  "categories": [
   {
@@ -73692,7 +73692,7 @@
    "thumbnail": null,
    "icon": "💅",
    "enabled": true,
-   "updatedAt": "2026-12-01"
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "pure-212371",
@@ -97962,7 +97962,7 @@
    "thumbnail": null,
    "icon": "🌮",
    "enabled": true,
-   "updatedAt": "2026-12-16"
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "pure-258641",
@@ -98127,7 +98127,7 @@
    "thumbnail": null,
    "icon": "🍛",
    "enabled": true,
-   "updatedAt": "2026-12-18"
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "pure-258652",
@@ -98291,21 +98291,6 @@
    "remindDays": null,
    "thumbnail": null,
    "icon": "🌲",
-   "enabled": true,
-   "updatedAt": "2026-12-18"
-  },
-  {
-   "id": "pure-258663",
-   "categoryId": "pure",
-   "subcategoryId": "咖哩",
-   "name": "新龍路188巷",
-   "lat": 24.860241,
-   "lng": 121.212681,
-   "note": "桃園市·龍星里",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": null,
-   "icon": "🍛",
    "enabled": true,
    "updatedAt": "2026-12-18"
   },
@@ -99237,7 +99222,7 @@
    "thumbnail": null,
    "icon": "🛣️",
    "enabled": true,
-   "updatedAt": "2026-12-22"
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "pure-258727",
@@ -99687,7 +99672,7 @@
    "thumbnail": null,
    "icon": "🏨",
    "enabled": true,
-   "updatedAt": "2026-12-22"
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "pure-258759",
@@ -100587,7 +100572,7 @@
    "thumbnail": null,
    "icon": "☕",
    "enabled": true,
-   "updatedAt": "2026-12-22"
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "pure-258820",
@@ -100677,7 +100662,187 @@
    "thumbnail": null,
    "icon": "🍰",
    "enabled": true,
-   "updatedAt": "2026-12-22"
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "pure-258826",
+   "categoryId": "pure",
+   "subcategoryId": "超市",
+   "name": "超市",
+   "lat": 24.257413,
+   "lng": 120.657982,
+   "note": "臺中市·神岡區",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🛒",
+   "enabled": true,
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "pure-258827",
+   "categoryId": "pure",
+   "subcategoryId": "公園",
+   "name": "公園",
+   "lat": 24.256781,
+   "lng": 120.656319,
+   "note": "臺中市·神岡區",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🌳",
+   "enabled": true,
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "pure-258828",
+   "categoryId": "pure",
+   "subcategoryId": "公園",
+   "name": "通河東街一段120巷接105巷1弄",
+   "lat": 25.085689,
+   "lng": 121.516467,
+   "note": "臺北市·士林區",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🌳",
+   "enabled": true,
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "pure-258829",
+   "categoryId": "pure",
+   "subcategoryId": "麵包店",
+   "name": "7-11 賓士門市街角",
+   "lat": 25.124623,
+   "lng": 121.468943,
+   "note": "臺北市·北投區",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🥐",
+   "enabled": true,
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "pure-258830",
+   "categoryId": "pure",
+   "subcategoryId": "車站(有票券)",
+   "name": "捷運明德站 建民路巷內",
+   "lat": 25.109373,
+   "lng": 121.517474,
+   "note": "臺北市·北投區",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🎫",
+   "enabled": true,
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "pure-258831",
+   "categoryId": "pure",
+   "subcategoryId": "大學&學院",
+   "name": "羅東國小",
+   "lat": 24.671912,
+   "lng": 121.772676,
+   "note": "宜蘭縣·開明里",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🎓",
+   "enabled": true,
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "pure-258832",
+   "categoryId": "pure",
+   "subcategoryId": "麵包店",
+   "name": "石牌站 透天旁路邊純點",
+   "lat": 25.112947,
+   "lng": 121.51311,
+   "note": "臺北市·北投區",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🥐",
+   "enabled": true,
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "pure-258833",
+   "categoryId": "pure",
+   "subcategoryId": "郵局",
+   "name": "龍潭國原院郵局",
+   "lat": 24.854262,
+   "lng": 121.253054,
+   "note": "桃園市·佳安里",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "📮",
+   "enabled": true,
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "pure-258834",
+   "categoryId": "pure",
+   "subcategoryId": "郵局",
+   "name": "高雙郵局",
+   "lat": 24.954571,
+   "lng": 121.189904,
+   "note": "桃園市·高雙里",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "📮",
+   "enabled": true,
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "pure-258835",
+   "categoryId": "pure",
+   "subcategoryId": "水邊",
+   "name": "星風釣魚池",
+   "lat": 24.936378,
+   "lng": 121.301629,
+   "note": "桃園市·大信里",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🌊",
+   "enabled": true,
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "pure-258836",
+   "categoryId": "pure",
+   "subcategoryId": "水邊",
+   "name": "星風釣魚池",
+   "lat": 24.936378,
+   "lng": 121.301629,
+   "note": "桃園市·大信里",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "🌊",
+   "enabled": true,
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "pure-258837",
+   "categoryId": "pure",
+   "subcategoryId": "服裝店",
+   "name": "神彩廣告前",
+   "lat": 24.562601,
+   "lng": 120.833452,
+   "note": "苗栗縣·玉華里",
+   "period": "",
+   "remindDays": null,
+   "thumbnail": null,
+   "icon": "👕",
+   "enabled": true,
+   "updatedAt": "2026-12-23"
   },
   {
    "id": "pc-1892",
@@ -101068,20 +101233,6 @@
    "period": "",
    "remindDays": null,
    "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/ccf66a6d6b58404182eb52217a6ec2ca.jpg",
-   "enabled": true,
-   "updatedAt": "2026-12-16"
-  },
-  {
-   "id": "pc-1864",
-   "categoryId": "postcard",
-   "subcategoryId": "花",
-   "name": "韓國薑餅屋",
-   "lat": 36.901788,
-   "lng": 127.530013,
-   "note": "韩国 / 南韓；薑餅屋",
-   "period": "",
-   "remindDays": null,
-   "thumbnail": "https://pikmin.talllkai.com/uploads/postcards/190e9c1ab35d419cb7edd59803b01796.jpg",
    "enabled": true,
    "updatedAt": "2026-12-16"
   },
